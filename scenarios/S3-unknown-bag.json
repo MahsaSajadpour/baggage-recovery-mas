@@ -1,0 +1,10 @@
+{
+  "id": "S3", "title": "Unknown bag tag",
+  "description": "The tracking agent has no record of the bag: the case fails with BAGGAGE_NOT_FOUND.",
+  "start": "2026-11-10T16:05",
+  "passengerId": "P-1003",
+  "report": {"bagTag": "0XA999999", "finalDestination": "YYC", "itinerary": ["XA838", "XA1103"],
+             "bagDescription": "Grey backpack", "reportedAt": "2026-11-10T16:07"},
+  "cancellations": [], "statusQueries": [], "omitAgents": [],
+  "expected": {"finalStatus": "FAILED", "errorCode": "BAGGAGE_NOT_FOUND", "planVersions": 0}
+}

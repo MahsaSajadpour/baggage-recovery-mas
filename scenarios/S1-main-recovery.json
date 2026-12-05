@@ -1,0 +1,12 @@
+{
+  "id": "S1", "title": "Main recovery (UC 8.1)",
+  "description": "Bag left behind in FRA; passenger prefers fewest connections; status query while in flight; delivered.",
+  "start": "2026-11-10T16:05",
+  "passengerId": "P-1001",
+  "report": {"bagTag": "0XA100001", "finalDestination": "YYC", "itinerary": ["XA838", "XA1103"],
+             "bagDescription": "Black hard-shell suitcase", "reportedAt": "2026-11-10T16:08"},
+  "cancellations": [],
+  "statusQueries": ["2026-11-11T01:00"],
+  "omitAgents": [],
+  "expected": {"finalStatus": "DELIVERED", "planVersions": 1, "basis": "PASSENGER_PREFERENCE", "flights": ["XA846"]}
+}

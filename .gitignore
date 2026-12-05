@@ -5,3 +5,7 @@ target/
 .DS_Store
 APDescription.txt
 MTPs-Main-Container.txt
+out/
+logs/
+.idea/
+*.iml

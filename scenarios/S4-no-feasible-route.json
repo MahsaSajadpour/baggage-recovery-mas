@@ -1,0 +1,10 @@
+{
+  "id": "S4", "title": "No feasible route",
+  "description": "Bag misrouted to KEF after the last KEF-YYC departure: no route within 36 h, case escalated.",
+  "start": "2026-11-11T02:00",
+  "passengerId": "P-1004",
+  "report": {"bagTag": "0XA100004", "finalDestination": "YYC", "itinerary": ["XA838", "XA1103"],
+             "bagDescription": "Blue suitcase with yellow strap", "reportedAt": "2026-11-11T02:05"},
+  "cancellations": [], "statusQueries": [], "omitAgents": [],
+  "expected": {"finalStatus": "ESCALATED", "errorCode": "NO_FEASIBLE_ROUTE", "planVersions": 0}
+}

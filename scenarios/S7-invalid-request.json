@@ -1,0 +1,10 @@
+{
+  "id": "S7", "title": "Invalid request",
+  "description": "The report has no bag tag: the coordinator refuses it with INVALID_REQUEST.",
+  "start": "2026-11-10T16:05",
+  "passengerId": "P-1007",
+  "report": {"finalDestination": "YYC", "itinerary": ["XA838", "XA1103"],
+             "bagDescription": "Brown leather bag", "reportedAt": "2026-11-10T16:07"},
+  "cancellations": [], "statusQueries": [], "omitAgents": [],
+  "expected": {"finalStatus": "REFUSED", "errorCode": "INVALID_REQUEST"}
+}

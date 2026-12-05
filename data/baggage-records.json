@@ -1,0 +1,26 @@
+{
+  "description": "Simulated baggage tracking records of 6 mishandled bags. Used by the Baggage Tracking Agent through BaggageRecordStore.",
+  "bags": [
+    {"bagTag": "0XA100001", "passengerId": "P-1001", "finalDestination": "YYC", "status": "LEFT_BEHIND", "station": "FRA", "availableAt": "2026-11-10T15:40",
+     "scanHistory": [
+       {"time": "2026-11-10T08:05", "station": "FRA", "event": "ON_HAND", "flightNo": null, "remark": "Checked in for XA838/XA1103 to YYC"},
+       {"time": "2026-11-10T09:40", "station": "FRA", "event": "LEFT_BEHIND", "flightNo": "XA838", "remark": "Not loaded on XA838: late transfer from the inbound flight"}]},
+    {"bagTag": "0XA100002", "passengerId": "P-1002", "finalDestination": "YYC", "status": "LEFT_BEHIND", "station": "FRA", "availableAt": "2026-11-10T15:50",
+     "scanHistory": [
+       {"time": "2026-11-10T09:45", "station": "FRA", "event": "LEFT_BEHIND", "flightNo": "XA838", "remark": "Security re-screening, missed XA838"}]},
+    {"bagTag": "0XA100003", "passengerId": "P-1008", "finalDestination": "YYC", "status": "LEFT_BEHIND", "station": "FRA", "availableAt": "2026-11-10T15:30",
+     "scanHistory": [
+       {"time": "2026-11-10T09:50", "station": "FRA", "event": "LEFT_BEHIND", "flightNo": "XA838", "remark": "Bag tag unreadable, sorted manually"}]},
+    {"bagTag": "0XA100004", "passengerId": "P-1004", "finalDestination": "YYC", "status": "MISROUTED", "station": "KEF", "availableAt": "2026-11-11T02:00",
+     "scanHistory": [
+       {"time": "2026-11-10T18:00", "station": "FRA", "event": "IN_FLIGHT", "flightNo": "XA880", "remark": "Loaded on XA880 to KEF by mistake"},
+       {"time": "2026-11-10T21:30", "station": "KEF", "event": "MISROUTED", "flightNo": "XA880", "remark": "Arrived at KEF, wrong station"}]},
+    {"bagTag": "0XA100005", "passengerId": "P-1005", "finalDestination": "YYC", "status": "AT_DESTINATION", "station": "YYC", "availableAt": "2026-11-10T14:30",
+     "scanHistory": [
+       {"time": "2026-11-10T14:30", "station": "YYC", "event": "AT_DESTINATION", "flightNo": "XA1103", "remark": "Arrived on a later flight than the passenger, unclaimed"}]},
+    {"bagTag": "0XA100006", "passengerId": "P-1006", "finalDestination": "YYC", "status": "MISROUTED", "station": "LHR", "availableAt": "2026-11-10T22:00",
+     "scanHistory": [
+       {"time": "2026-11-10T17:10", "station": "FRA", "event": "IN_FLIGHT", "flightNo": "XA856", "remark": "Loaded on XA856 to LHR by mistake"},
+       {"time": "2026-11-10T18:50", "station": "LHR", "event": "MISROUTED", "flightNo": "XA856", "remark": "Arrived at LHR, wrong station"}]}
+  ]
+}

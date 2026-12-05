@@ -1,0 +1,10 @@
+{
+  "id": "S8", "title": "Routing Agent not registered",
+  "description": "Fault injection: the Routing Agent is not started; the DF search finds no route-planning service and the case is escalated.",
+  "start": "2026-11-10T16:05",
+  "passengerId": "P-1008",
+  "report": {"bagTag": "0XA100003", "finalDestination": "YYC", "itinerary": ["XA838", "XA1103"],
+             "bagDescription": "Purple suitcase", "reportedAt": "2026-11-10T16:07"},
+  "cancellations": [], "statusQueries": [], "omitAgents": ["routing-agent"],
+  "expected": {"finalStatus": "ESCALATED", "errorCode": "AGENT_UNAVAILABLE", "planVersions": 0}
+}

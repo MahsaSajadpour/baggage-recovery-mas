@@ -1,0 +1,10 @@
+{
+  "id": "S5", "title": "Bag already at destination",
+  "description": "The bag arrived in YYC on a later flight: no routing needed, local courier delivery.",
+  "start": "2026-11-10T15:00",
+  "passengerId": "P-1005",
+  "report": {"bagTag": "0XA100005", "finalDestination": "YYC", "itinerary": ["XA838", "XA1103"],
+             "bagDescription": "Green carry-on", "reportedAt": "2026-11-10T15:02"},
+  "cancellations": [], "statusQueries": [], "omitAgents": [],
+  "expected": {"finalStatus": "DELIVERED", "planVersions": 1, "basis": "NO_ROUTING_NEEDED"}
+}

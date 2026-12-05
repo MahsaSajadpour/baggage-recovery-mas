@@ -1,0 +1,10 @@
+{
+  "id": "S6", "title": "Passenger constraint unmet",
+  "description": "Passenger accepts only non-stop routes; only a 1-connection route exists from LHR: coordinator falls back to the earliest arrival.",
+  "start": "2026-11-10T22:05",
+  "passengerId": "P-1006",
+  "report": {"bagTag": "0XA100006", "finalDestination": "YYC", "itinerary": ["XA838", "XA1103"],
+             "bagDescription": "Silver aluminium case", "reportedAt": "2026-11-10T22:10"},
+  "cancellations": [], "statusQueries": [], "omitAgents": [],
+  "expected": {"finalStatus": "DELIVERED", "planVersions": 1, "basis": "COORDINATOR_FALLBACK", "flights": ["XA890", "XA1301"]}
+}

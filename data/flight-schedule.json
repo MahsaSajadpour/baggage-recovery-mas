@@ -1,0 +1,21 @@
+{
+  "description": "Fictional carrier XA, 10-11 Nov 2026, all times UTC (yyyy-MM-ddTHH:mm). Used by the Routing Agent through FlightScheduleStore.",
+  "flights": [
+    {"flightNo": "XA838",  "origin": "FRA", "destination": "YYZ", "departure": "2026-11-10T10:00", "arrival": "2026-11-10T19:00"},
+    {"flightNo": "XA1103", "origin": "YYZ", "destination": "YYC", "departure": "2026-11-10T20:30", "arrival": "2026-11-11T00:55"},
+    {"flightNo": "XA850",  "origin": "FRA", "destination": "YVR", "departure": "2026-11-10T17:30", "arrival": "2026-11-11T03:30"},
+    {"flightNo": "XA1205", "origin": "YVR", "destination": "YYC", "departure": "2026-11-11T05:00", "arrival": "2026-11-11T06:25"},
+    {"flightNo": "XA1207", "origin": "YVR", "destination": "YYC", "departure": "2026-11-11T09:40", "arrival": "2026-11-11T11:05"},
+    {"flightNo": "XA1209", "origin": "YVR", "destination": "YYC", "departure": "2026-11-11T13:00", "arrival": "2026-11-11T14:25"},
+    {"flightNo": "XA846",  "origin": "FRA", "destination": "YYC", "departure": "2026-11-10T22:30", "arrival": "2026-11-11T08:15"},
+    {"flightNo": "XA856",  "origin": "FRA", "destination": "LHR", "departure": "2026-11-10T17:10", "arrival": "2026-11-10T18:50"},
+    {"flightNo": "XA870",  "origin": "LHR", "destination": "YYC", "departure": "2026-11-10T21:45", "arrival": "2026-11-11T06:45"},
+    {"flightNo": "XA862",  "origin": "FRA", "destination": "YYZ", "departure": "2026-11-10T17:20", "arrival": "2026-11-11T02:20"},
+    {"flightNo": "XA1105", "origin": "YYZ", "destination": "YYC", "departure": "2026-11-11T03:30", "arrival": "2026-11-11T07:55"},
+    {"flightNo": "XA880",  "origin": "FRA", "destination": "KEF", "departure": "2026-11-10T18:00", "arrival": "2026-11-10T21:30"},
+    {"flightNo": "XA882",  "origin": "KEF", "destination": "YYC", "departure": "2026-11-11T01:30", "arrival": "2026-11-11T09:10"},
+    {"flightNo": "XA890",  "origin": "LHR", "destination": "YUL", "departure": "2026-11-11T09:00", "arrival": "2026-11-11T16:00"},
+    {"flightNo": "XA1301", "origin": "YUL", "destination": "YYC", "departure": "2026-11-11T18:00", "arrival": "2026-11-11T22:30"},
+    {"flightNo": "XA1107", "origin": "YYZ", "destination": "YVR", "departure": "2026-11-11T12:00", "arrival": "2026-11-11T16:50"}
+  ]
+}

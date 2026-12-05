@@ -1,0 +1,12 @@
+{
+  "id": "S2", "title": "Disruption and re-planning (UC 8.2)",
+  "description": "Passenger prefers fastest (XA850 + XA1205 via YVR); XA1205 is cancelled at 23:00 while the bag is in the air; re-plan from YVR.",
+  "start": "2026-11-10T16:15",
+  "passengerId": "P-1002",
+  "report": {"bagTag": "0XA100002", "finalDestination": "YYC", "itinerary": ["XA838", "XA1103"],
+             "bagDescription": "Red duffel bag", "reportedAt": "2026-11-10T16:20"},
+  "cancellations": [{"flightNo": "XA1205", "knownAt": "2026-11-10T23:00", "reason": "Aircraft technical issue"}],
+  "statusQueries": ["2026-11-11T04:00"],
+  "omitAgents": [],
+  "expected": {"finalStatus": "DELIVERED", "planVersions": 2, "basis": "PASSENGER_PREFERENCE", "flights": ["XA1207"]}
+}

@@ -1,0 +1,13 @@
+{
+  "description": "Fictional passenger profiles. Local knowledge of the Passenger Agent; preferences never leave it.",
+  "passengers": [
+    {"passengerId": "P-1001", "name": "Alex Morgan",   "contact": "alex.morgan@example.com",  "deliveryAddress": "12 Bow Trail SW, Calgary",        "preferences": {"priority": "FEWEST_CONNECTIONS", "maxConnections": -1}},
+    {"passengerId": "P-1002", "name": "Priya Shah",    "contact": "priya.shah@example.com",   "deliveryAddress": "400 4 Ave SW, Calgary",           "preferences": {"priority": "FASTEST", "maxConnections": -1}},
+    {"passengerId": "P-1003", "name": "Daniel Okafor", "contact": "d.okafor@example.com",     "deliveryAddress": "2500 University Dr NW, Calgary",  "preferences": {"priority": "BALANCED", "maxConnections": -1}},
+    {"passengerId": "P-1004", "name": "Sofia Rossi",   "contact": "sofia.rossi@example.com",  "deliveryAddress": "88 Stephen Ave, Calgary",         "preferences": {"priority": "BALANCED", "maxConnections": 2}},
+    {"passengerId": "P-1005", "name": "Liam Chen",     "contact": "liam.chen@example.com",    "deliveryAddress": "1 Olympic Way SE, Calgary",       "preferences": {"priority": "FASTEST", "maxConnections": -1}},
+    {"passengerId": "P-1006", "name": "Emma Novak",    "contact": "emma.novak@example.com",   "deliveryAddress": "210 Kensington Rd NW, Calgary",   "preferences": {"priority": "BALANCED", "maxConnections": 0}},
+    {"passengerId": "P-1007", "name": "Noah Fischer",  "contact": "noah.fischer@example.com", "deliveryAddress": "55 Mission Rd SW, Calgary",       "preferences": {"priority": "BALANCED", "maxConnections": -1}},
+    {"passengerId": "P-1008", "name": "Mia Laurent",   "contact": "mia.laurent@example.com",  "deliveryAddress": "900 Centre St N, Calgary",        "preferences": {"priority": "FASTEST", "maxConnections": -1}}
+  ]
+}
